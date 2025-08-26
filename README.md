@@ -1,16 +1,16 @@
-## Hi there 👋
+<!-- Hero Section -->
+<h1 align="center">✨ Amrat Kukreja ✨</h1>
+<h3 align="center">🚀 Software Engineer | 🤖 AI & Full Stack Developer | ☁️ Cloud & Deployment Enthusiast</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=4CAF50&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;AI+Driven+Web+Solutions;Cloud+%26+Automation+Enthusiast;Always+Learning+%26+Innovating" alt="Typing SVG" />
+</p>
 
-<!--
-**AmratKukreja/AmratKukreja** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🙋 About Me
+```yaml
+Name: Amrat Kukreja
+Role: Software Engineer (Full Stack & AI Enthusiast)
+Email: amratkukreja@gmail.com
+Location: Pakistan
+Interests: [Full Stack Development, AI Solutions, Cloud Deployment, Automation, Open Source]
