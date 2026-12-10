@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" viewBox="0 0 840 200" fill="none"><style>
+text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue","Segoe UI",Helvetica,Arial,sans-serif}
+.fb{transform-box:fill-box;transform-origin:center}
+.in{opacity:0;animation:up 1s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.drift1{animation:d1 16s ease-in-out infinite alternate}
+.drift2{animation:d2 19s ease-in-out infinite alternate}
+.drift3{animation:d3 22s ease-in-out infinite alternate}
+.drift4{animation:d4 18s ease-in-out infinite alternate}
+@keyframes d1{to{transform:translate(260px,60px) scale(1.3)}}
+@keyframes d2{to{transform:translate(-280px,-40px) scale(.85)}}
+@keyframes d3{to{transform:translate(160px,-80px) scale(1.4)}}
+@keyframes d4{to{transform:translate(-180px,60px) scale(1.2)}}
+.shine{animation:shine 7s ease-in-out infinite}
+@keyframes shine{0%,55%{transform:translateX(-260px)}100%{transform:translateX(1120px)}}
+
+.pop{opacity:0;animation:pop 1s cubic-bezier(.34,1.56,.64,1) forwards}
+@keyframes pop{from{opacity:0;transform:translateY(26px) scale(.9)}to{opacity:1;transform:none}}
+.w1{animation-delay:.1s}.w2{animation-delay:.25s}.w3{animation-delay:.4s}.w4{animation-delay:.55s}
+.shine{animation-duration:6s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.in,.pop{opacity:1!important}}</style><defs><linearGradient id="g0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A84FF"/><stop offset="1" stop-color="#5E5CE6"/></linearGradient><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF9F0A"/><stop offset="1" stop-color="#FF375F"/></linearGradient><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#64D2FF"/><stop offset="1" stop-color="#30D158"/></linearGradient><linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#FF9F0A"/><stop offset="1" stop-color="#FF375F"/></linearGradient><linearGradient id="hi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="sheen" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="all"><rect x="0" y="2" width="195" height="196" rx="30"/><rect x="215" y="2" width="195" height="196" rx="30"/><rect x="430" y="2" width="195" height="196" rx="30"/><rect x="645" y="2" width="195" height="196" rx="30"/></clipPath></defs><g class="fb pop w1">
+<rect x="0" y="2" width="195" height="196" rx="30" fill="url(#g0)"/>
+<rect x="0" y="2" width="195" height="196" rx="30" fill="url(#hi)" stroke="#fff" stroke-opacity=".25"/>
+<circle cx="34" cy="38" r="7" fill="#fff"/><rect x="22" y="49" width="24" height="14" rx="7" fill="#fff"/><circle cx="54" cy="40" r="6" fill="#fff" opacity=".7"/><rect x="44" y="50" width="21" height="12" rx="6" fill="#fff" opacity=".7"/>
+<text x="22" y="130" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#fff">3M+</text>
+<text x="22" y="158" font-size="14" font-weight="600" fill="#fff">users on portals</text>
+<text x="22" y="178" font-size="14" font-weight="500" fill="#fff" fill-opacity=".8">I designed &amp; shipped</text>
+</g><g class="fb pop w2">
+<rect x="215" y="2" width="195" height="196" rx="30" fill="url(#g1)"/>
+<rect x="215" y="2" width="195" height="196" rx="30" fill="url(#hi)" stroke="#fff" stroke-opacity=".25"/>
+<circle cx="253" cy="44" r="14" stroke="#fff" stroke-width="3"/><path d="M253 36v8l6 4" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<text x="237" y="130" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#fff">6+</text>
+<text x="237" y="158" font-size="14" font-weight="600" fill="#fff">years writing</text>
+<text x="237" y="178" font-size="14" font-weight="500" fill="#fff" fill-opacity=".8">production code</text>
+</g><g class="fb pop w3">
+<rect x="430" y="2" width="195" height="196" rx="30" fill="url(#g2)"/>
+<rect x="430" y="2" width="195" height="196" rx="30" fill="url(#hi)" stroke="#fff" stroke-opacity=".25"/>
+<rect x="454" y="36" width="30" height="21" rx="5" stroke="#fff" stroke-width="3"/><path d="M463 36v-4h12v4" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<text x="452" y="130" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#fff">4</text>
+<text x="452" y="158" font-size="14" font-weight="600" fill="#fff">industries: fintech,</text>
+<text x="452" y="178" font-size="14" font-weight="500" fill="#fff" fill-opacity=".8">banking, ERP, govtech</text>
+</g><g class="fb pop w4">
+<rect x="645" y="2" width="195" height="196" rx="30" fill="#1C1C1E" stroke="#fff" stroke-opacity=".14"/>
+<path d="M677 34l-9 10 9 10M691 34l9 10-9 10" stroke="#FF9F0A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="667" y="98" font-size="14" font-weight="600" fill="#FF9F0A">Right now</text>
+<text x="665" y="138" font-size="40" font-weight="700" letter-spacing="-1" fill="url(#sw)">SwiftUI</text>
+<text x="667" y="162" font-size="14" font-weight="600" fill="#F5F5F7">Apple Developer</text>
+<text x="667" y="181" font-size="14" font-weight="500" fill="#A1A1A6">Academy · Naples</text>
+</g><g clip-path="url(#all)"><g class="shine"><rect x="0" y="0" width="120" height="200" fill="url(#sheen)" transform="skewX(-20)"/></g></g></svg>

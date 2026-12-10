@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="454" viewBox="0 0 840 454" fill="none"><style>
+text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue","Segoe UI",Helvetica,Arial,sans-serif}
+.fb{transform-box:fill-box;transform-origin:center}
+.in{opacity:0;animation:up 1s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.drift1{animation:d1 16s ease-in-out infinite alternate}
+.drift2{animation:d2 19s ease-in-out infinite alternate}
+.drift3{animation:d3 22s ease-in-out infinite alternate}
+.drift4{animation:d4 18s ease-in-out infinite alternate}
+@keyframes d1{to{transform:translate(260px,60px) scale(1.3)}}
+@keyframes d2{to{transform:translate(-280px,-40px) scale(.85)}}
+@keyframes d3{to{transform:translate(160px,-80px) scale(1.4)}}
+@keyframes d4{to{transform:translate(-180px,60px) scale(1.2)}}
+.shine{animation:shine 7s ease-in-out infinite}
+@keyframes shine{0%,55%{transform:translateX(-260px)}100%{transform:translateX(1120px)}}
+
+.line{stroke-dasharray:262;stroke-dashoffset:262;animation:draw 2.2s cubic-bezier(.6,0,.2,1) .3s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.node{transform:scale(0);animation:node .6s cubic-bezier(.34,1.56,.64,1) forwards}
+@keyframes node{to{transform:scale(1)}}
+.ring{animation:ring 2s ease-out 2s infinite;opacity:0}
+@keyframes ring{from{transform:scale(1);opacity:.7}to{transform:scale(2.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){.line{stroke-dashoffset:0!important}.node{transform:none!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.in,.pop{opacity:1!important}}</style><defs>
+<clipPath id="card"><rect width="840" height="454" rx="28"/></clipPath>
+<filter id="blur" filterUnits="userSpaceOnUse" x="-300" y="-300" width="1440" height="1054"><feGaussianBlur stdDeviation="55"/></filter>
+<linearGradient id="sheen" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#card)">
+<rect width="840" height="454" fill="#000"/>
+<g filter="url(#blur)" opacity="0.38"><circle class="fb drift1" cx="760" cy="60" r="130" fill="#0A84FF"/><circle class="fb drift2" cx="80" cy="414" r="120" fill="#BF5AF2"/></g>
+</g>
+<defs><linearGradient id="ln" gradientUnits="userSpaceOnUse" x1="0" y1="106" x2="0" y2="358"><stop offset="0" stop-color="#FF9F0A"/><stop offset=".35" stop-color="#0A84FF"/><stop offset=".7" stop-color="#BF5AF2"/><stop offset="1" stop-color="#30D158"/></linearGradient></defs>
+<text class="in" x="40" y="62" font-size="28" font-weight="700" letter-spacing="-.5" fill="#F5F5F7">Where I've worked</text>
+<path class="line" d="M60 106V358" stroke="url(#ln)" stroke-width="2.5" stroke-linecap="round"/>
+<circle class="fb ring" cx="60" cy="106" r="7" fill="#FF9F0A"/><circle class="fb node" style="animation-delay:0.35s" cx="60" cy="106" r="7" fill="#FF9F0A" stroke="#000" stroke-width="3"/>
+<g class="in" style="animation-delay:0.45s">
+<text x="90" y="112" font-size="18" font-weight="600" fill="#F5F5F7">iOS Developer (Training Program)</text>
+<text x="800" y="112" text-anchor="end" font-size="14" font-weight="500" fill="#8E8E93">Sep 2026 – now</text>
+<text x="90" y="134" font-size="14" font-weight="600" fill="#FF9F0A">Apple Developer Academy · Naples, Italy</text>
+<text x="90" y="155" font-size="14" fill="#A1A1A6">Building and shipping Swift/SwiftUI apps through App Store Connect</text></g><circle class="fb node" style="animation-delay:0.85s" cx="60" cy="190" r="7" fill="#0A84FF" stroke="#000" stroke-width="3"/>
+<g class="in" style="animation-delay:0.95s">
+<text x="90" y="196" font-size="18" font-weight="600" fill="#F5F5F7">Senior Software Developer</text>
+<text x="800" y="196" text-anchor="end" font-size="14" font-weight="500" fill="#8E8E93">2024 – 2025</text>
+<text x="90" y="218" font-size="14" font-weight="600" fill="#0A84FF">JIBE ERP · Miami (remote)</text>
+<text x="90" y="239" font-size="14" fill="#A1A1A6">Vessel, cargo, voyage and freight modules for a maritime ERP in NestJS</text></g><circle class="fb node" style="animation-delay:1.35s" cx="60" cy="274" r="7" fill="#BF5AF2" stroke="#000" stroke-width="3"/>
+<g class="in" style="animation-delay:1.45s">
+<text x="90" y="280" font-size="18" font-weight="600" fill="#F5F5F7">Senior Full-Stack Developer</text>
+<text x="800" y="280" text-anchor="end" font-size="14" font-weight="500" fill="#8E8E93">2022 – 2024</text>
+<text x="90" y="302" font-size="14" font-weight="600" fill="#BF5AF2">Entropy-X LLC · Dubai (remote)</text>
+<text x="90" y="323" font-size="14" fill="#A1A1A6">Fintech and digital-banking microservices in Node.js and Spring Boot</text></g><circle class="fb node" style="animation-delay:1.85s" cx="60" cy="358" r="7" fill="#30D158" stroke="#000" stroke-width="3"/>
+<g class="in" style="animation-delay:1.95s">
+<text x="90" y="364" font-size="18" font-weight="600" fill="#F5F5F7">Full-Stack Engineer</text>
+<text x="800" y="364" text-anchor="end" font-size="14" font-weight="500" fill="#8E8E93">2020 – 2022</text>
+<text x="90" y="386" font-size="14" font-weight="600" fill="#30D158">SIBAU Testing Service · Sukkur</text>
+<text x="90" y="407" font-size="14" fill="#A1A1A6">Government-scale portals for 3M+ users with FastAPI, Node.js and Angular</text></g></svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="340" viewBox="0 0 840 340" fill="none"><style>
+text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue","Segoe UI",Helvetica,Arial,sans-serif}
+.fb{transform-box:fill-box;transform-origin:center}
+.in{opacity:0;animation:up 1s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.drift1{animation:d1 16s ease-in-out infinite alternate}
+.drift2{animation:d2 19s ease-in-out infinite alternate}
+.drift3{animation:d3 22s ease-in-out infinite alternate}
+.drift4{animation:d4 18s ease-in-out infinite alternate}
+@keyframes d1{to{transform:translate(260px,60px) scale(1.3)}}
+@keyframes d2{to{transform:translate(-280px,-40px) scale(.85)}}
+@keyframes d3{to{transform:translate(160px,-80px) scale(1.4)}}
+@keyframes d4{to{transform:translate(-180px,60px) scale(1.2)}}
+.shine{animation:shine 7s ease-in-out infinite}
+@keyframes shine{0%,55%{transform:translateX(-260px)}100%{transform:translateX(1120px)}}
+
+.d1{animation-delay:.15s}.d2{animation-delay:.45s}.d3{animation-delay:.85s}.d4{animation-delay:1.25s}.d5{animation-delay:.6s}
+.r{opacity:0;animation:roll 12s infinite}
+.r2{animation-delay:3s}.r3{animation-delay:6s}.r4{animation-delay:9s}
+@keyframes roll{0%{opacity:0;transform:translateY(16px)}4%,21%{opacity:1;transform:none}25%,100%{opacity:0;transform:translateY(-16px)}}
+.dot{animation:blink 2s ease-in-out infinite}
+@keyframes blink{50%{opacity:.4}}
+.ring{animation:ring 2s ease-out infinite}
+@keyframes ring{from{transform:scale(1);opacity:.7}to{transform:scale(2.8);opacity:0}}
+.float{animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px) rotate(-2deg)}}
+.pop{opacity:0;animation:pop 1.1s cubic-bezier(.34,1.56,.64,1) .5s forwards}
+@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.r{opacity:0!important}.r1{opacity:1!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.in,.pop{opacity:1!important}}</style><defs>
+<clipPath id="card"><rect width="840" height="340" rx="28"/></clipPath>
+<filter id="blur" filterUnits="userSpaceOnUse" x="-300" y="-300" width="1440" height="940"><feGaussianBlur stdDeviation="55"/></filter>
+<linearGradient id="sheen" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#card)">
+<rect width="840" height="340" fill="#000"/>
+<g filter="url(#blur)" opacity="0.62"><circle class="fb drift1" cx="150" cy="70" r="130" fill="#0A84FF"/><circle class="fb drift2" cx="700" cy="270" r="150" fill="#BF5AF2"/><circle class="fb drift3" cx="480" cy="40" r="110" fill="#FF375F"/><circle class="fb drift4" cx="300" cy="300" r="120" fill="#30D158"/></g>
+</g>
+<defs>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity=".04"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity=".3"/></linearGradient>
+<linearGradient id="name" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#C7C7CC"/></linearGradient>
+<linearGradient id="icon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A84FF"/><stop offset=".55" stop-color="#BF5AF2"/><stop offset="1" stop-color="#FF375F"/></linearGradient>
+<linearGradient id="iconHi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="panel"><rect x="24" y="24" width="792" height="292" rx="22"/></clipPath>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect x="24" y="24" width="792" height="292" rx="22" fill="url(#glass)" stroke="url(#edge)"/>
+<g clip-path="url(#panel)"><g class="shine"><rect x="0" y="0" width="140" height="340" fill="url(#sheen)" transform="skewX(-20)"/></g></g>
+<circle cx="56" cy="54" r="6" fill="#FF5F57"/><circle cx="76" cy="54" r="6" fill="#FEBC2E"/><circle cx="96" cy="54" r="6" fill="#28C840"/>
+<text class="in d1" x="64" y="114" font-size="20" fill="#A1A1A6">Hi there, I'm</text>
+<text class="in d2" x="62" y="178" font-size="62" font-weight="700" letter-spacing="-1.5" fill="url(#name)">Amrat Kukreja</text>
+<g class="in d3"><text class="r r1" x="64" y="224" font-size="24" font-weight="500" fill="#E5E5EA">Senior Software Engineer</text><text class="r r2" x="64" y="224" font-size="24" font-weight="500" fill="#E5E5EA">Backend &amp; fintech architect</text><text class="r r3" x="64" y="224" font-size="24" font-weight="500" fill="#E5E5EA">Building iOS apps in SwiftUI</text><text class="r r4" x="64" y="224" font-size="24" font-weight="500" fill="#E5E5EA">Turning coffee into microservices</text></g>
+<g class="in d4">
+  <rect x="64" y="252" width="384" height="38" rx="19" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".22"/>
+  <circle class="fb ring" cx="86" cy="271" r="5" fill="#30D158"/>
+  <circle class="dot" cx="86" cy="271" r="5" fill="#30D158"/>
+  <text x="102" y="276" font-size="15" font-weight="500" fill="#F5F5F7">Open to remote &amp; onsite roles in Europe</text>
+</g>
+<ellipse cx="682" cy="284" rx="62" ry="9" fill="#000" opacity=".45" filter="url(#soft)"/>
+<g class="fb pop"><g class="fb float">
+  <rect x="600" y="90" width="164" height="164" rx="38" fill="url(#icon)"/>
+  <rect x="600" y="90" width="164" height="164" rx="38" fill="url(#iconHi)" stroke="#fff" stroke-opacity=".35"/>
+  <text x="682" y="196" text-anchor="middle" font-size="70" font-weight="700" letter-spacing="-2" fill="#fff">AK</text>
+</g></g>
+</svg>

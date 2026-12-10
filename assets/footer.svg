@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="180" viewBox="0 0 840 180" fill="none"><style>
+text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue","Segoe UI",Helvetica,Arial,sans-serif}
+.fb{transform-box:fill-box;transform-origin:center}
+.in{opacity:0;animation:up 1s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.drift1{animation:d1 16s ease-in-out infinite alternate}
+.drift2{animation:d2 19s ease-in-out infinite alternate}
+.drift3{animation:d3 22s ease-in-out infinite alternate}
+.drift4{animation:d4 18s ease-in-out infinite alternate}
+@keyframes d1{to{transform:translate(260px,60px) scale(1.3)}}
+@keyframes d2{to{transform:translate(-280px,-40px) scale(.85)}}
+@keyframes d3{to{transform:translate(160px,-80px) scale(1.4)}}
+@keyframes d4{to{transform:translate(-180px,60px) scale(1.2)}}
+.shine{animation:shine 7s ease-in-out infinite}
+@keyframes shine{0%,55%{transform:translateX(-260px)}100%{transform:translateX(1120px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.in,.pop{opacity:1!important}}</style><defs>
+<clipPath id="card"><rect width="840" height="180" rx="28"/></clipPath>
+<filter id="blur" filterUnits="userSpaceOnUse" x="-300" y="-300" width="1440" height="780"><feGaussianBlur stdDeviation="55"/></filter>
+<linearGradient id="sheen" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#card)">
+<rect width="840" height="180" fill="#000"/>
+<g filter="url(#blur)" opacity="0.45"><circle class="fb drift1" cx="140" cy="160" r="120" fill="#FF375F"/><circle class="fb drift2" cx="700" cy="30" r="130" fill="#0A84FF"/><circle class="fb drift3" cx="420" cy="200" r="100" fill="#BF5AF2"/></g>
+</g>
+<defs><linearGradient id="flow" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
+<stop offset="0" stop-color="#64D2FF"/><stop offset=".25" stop-color="#0A84FF"/><stop offset=".5" stop-color="#BF5AF2"/><stop offset=".75" stop-color="#FF375F"/><stop offset="1" stop-color="#64D2FF"/>
+<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="840 0" dur="6s" repeatCount="indefinite"/></linearGradient></defs>
+<text class="in" x="420" y="88" text-anchor="middle" font-size="40" font-weight="700" letter-spacing="-1" fill="url(#flow)">Let's build something people love.</text>
+<text class="in" style="animation-delay:.3s" x="420" y="126" text-anchor="middle" font-size="16" fill="#A1A1A6">Remote or onsite anywhere in Europe  —  tap to say hi on LinkedIn</text>
+</svg>
