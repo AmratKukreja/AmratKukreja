@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<a href="https://linkedin.com/in/amrat-kukreja"><img src="./assets/hero.svg" width="100%" alt="Amrat Kukreja: Senior Software Engineer"/></a>
+<a href="https://linkedin.com/in/amrat-kukreja"><img src="./assets/hero.svg" width="100%" alt="Amrat Kukreja: Software Engineer"/></a>
 
 <p>
   <a href="https://linkedin.com/in/amrat-kukreja"><img src="https://img.shields.io/badge/LinkedIn-0A84FF?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -10,7 +10,7 @@
   <img src="https://komarev.com/ghpvc/?username=AmratKukreja&style=for-the-badge&color=BF5AF2&label=Profile+views" />
 </p>
 
-<img src="./assets/widgets.svg" width="100%" alt="3M+ users, 6+ years, 4 industries, currently SwiftUI"/>
+<img src="./assets/widgets.svg" width="100%" alt="3M+ users, 4 industries, currently SwiftUI"/>
 
 </div>
 
