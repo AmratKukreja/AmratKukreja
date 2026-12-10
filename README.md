@@ -1,4 +1,3 @@
-<!-- 🔁 Replace every YOUR_GITHUB_USERNAME with your real GitHub username -->
 
 <div align="center">
 
@@ -8,7 +7,7 @@
   <a href="https://linkedin.com/in/amrat-kukreja"><img src="https://img.shields.io/badge/LinkedIn-0A84FF?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:amratkukreja@gmail.com"><img src="https://img.shields.io/badge/Email-FF375F?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Onsite-Europe%20%F0%9F%87%AA%F0%9F%87%BA-30D158?style=for-the-badge"/>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=BF5AF2&label=Profile+views" />
+  <img src="https://komarev.com/ghpvc/?username=AmratKukreja&style=for-the-badge&color=BF5AF2&label=Profile+views" />
 </p>
 
 <img src="./assets/widgets.svg" width="100%" alt="3M+ users, 6+ years, 4 industries, currently SwiftUI"/>
@@ -66,14 +65,14 @@ const amrat = {
 
 <div align="center">
 
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YOUR_GITHUB_USERNAME&theme=tokyonight" />
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_GITHUB_USERNAME&theme=tokyonight" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AmratKukreja&theme=tokyonight" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AmratKukreja&theme=tokyonight" />
 
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=AmratKukreja&theme=tokyonight&hide_border=true" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake-dark.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AmratKukreja/AmratKukreja/output/github-snake-dark.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/AmratKukreja/AmratKukreja/output/github-snake.svg" />
 </picture>
 
 <sub>😂 <i>"It works on my machine."</i> Then we ship your machine. That's how Docker was born.</sub>
