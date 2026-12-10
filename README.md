@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<a href="https://linkedin.com/in/amrat-kukreja"><img src="./assets/hero.svg" width="100%" alt="Amrat Kukreja: Software Engineer"/></a>
+<a ><img src="./assets/hero.svg" width="100%" alt="Amrat Kukreja: Software Engineer"/></a>
 
 <p>
   <a href="mailto:amratkukreja@gmail.com"><img src="https://img.shields.io/badge/Email-FF375F?style=for-the-badge&logo=gmail&logoColor=white"/></a>
