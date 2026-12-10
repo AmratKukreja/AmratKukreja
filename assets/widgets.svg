@@ -29,7 +29,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text"
 <rect x="215" y="2" width="195" height="196" rx="30" fill="url(#g1)"/>
 <rect x="215" y="2" width="195" height="196" rx="30" fill="url(#hi)" stroke="#fff" stroke-opacity=".25"/>
 <circle cx="253" cy="44" r="14" stroke="#fff" stroke-width="3"/><path d="M253 36v8l6 4" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-<text x="237" y="130" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#fff">6+</text>
+<text x="237" y="130" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#fff">1+</text>
 <text x="237" y="158" font-size="14" font-weight="600" fill="#fff">years writing</text>
 <text x="237" y="178" font-size="14" font-weight="500" fill="#fff" fill-opacity=".8">production code</text>
 </g><g class="fb pop w3">
