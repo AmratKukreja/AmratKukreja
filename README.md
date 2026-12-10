@@ -25,7 +25,7 @@ I build the boring-but-critical stuff that has to **never go down**: payment flo
 
 ```ts
 const amrat = {
-  role: "Senior Software Engineer",
+  role: "Software Engineer",
   location: "Naples, Italy (remote-friendly)",
   domains: ["Fintech", "Digital Banking", "Maritime ERP", "GovTech"],
   superpowers: [
