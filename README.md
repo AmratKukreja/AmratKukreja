@@ -4,7 +4,6 @@
 <a href="https://linkedin.com/in/amrat-kukreja"><img src="./assets/hero.svg" width="100%" alt="Amrat Kukreja: Software Engineer"/></a>
 
 <p>
-  <a href="https://linkedin.com/in/amrat-kukreja"><img src="https://img.shields.io/badge/LinkedIn-0A84FF?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:amratkukreja@gmail.com"><img src="https://img.shields.io/badge/Email-FF375F?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Onsite-Europe%20%F0%9F%87%AA%F0%9F%87%BA-30D158?style=for-the-badge"/>
   <img src="https://komarev.com/ghpvc/?username=AmratKukreja&style=for-the-badge&color=BF5AF2&label=Profile+views" />
